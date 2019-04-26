@@ -4,6 +4,7 @@ Meetings:  What problem are we solving?
 
 Agenda items:
 1. Paragraph review for NSF report and Github repo
+
 2. Roadmap
 3. Design plan
 4. Make a list of questions for SGCI/Steven
